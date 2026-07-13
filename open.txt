@@ -1,0 +1,6 @@
+Running the App
+
+  cd "C:\Users\32701\Desktop\网页设计2"
+  npm run dev      # Start dev server
+  npm run build    # Production build
+  npm run preview  # Preview production build
